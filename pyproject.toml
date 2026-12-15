@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxpopuli-asr-eval"
+version = "0.1.0"
+description = "Reproduce and audit a three-provider speech recognition benchmark on VoxPopuli."
+requires-python = ">=3.11"
+dependencies = [
+    "filelock>=3.16,<4",
+    "jiwer==4.0.0",
+    "matplotlib>=3.8,<4",
+    "python-dotenv>=1,<2",
+    "requests>=2.32.4,<3",
+    "soundfile>=0.13,<1",
+    "webrtcvad-wheels==2.0.14",
+    "whisper-normalizer==0.1.12",
+]
+
+[project.scripts]
+asr-eval = "asr_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

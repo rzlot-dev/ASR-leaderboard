@@ -1,0 +1,8 @@
+filelock==3.32.7
+jiwer==4.0.0
+matplotlib==3.11.2
+python-dotenv==1.0.0
+requests==2.34.2
+soundfile==0.14.0
+webrtcvad-wheels==2.0.14
+whisper-normalizer==0.1.12
